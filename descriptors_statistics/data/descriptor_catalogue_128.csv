@@ -1,0 +1,129 @@
+id,feature,label
+F001,Msite_config_entropy,M-site composition entropy
+F002,M12_neighbor_entropy_mean,12 NN: neighbor entropy mean
+F003,M12_neighbor_entropy_std,12 NN: neighbor entropy SD
+F004,M12_neighbor_entropy_min,12 NN: neighbor entropy min
+F005,M12_neighbor_entropy_max,12 NN: neighbor entropy max
+F006,M24_neighbor_entropy_mean,24 NN: neighbor entropy mean
+F007,M24_neighbor_entropy_std,24 NN: neighbor entropy SD
+F008,M24_neighbor_entropy_min,24 NN: neighbor entropy min
+F009,M24_neighbor_entropy_max,24 NN: neighbor entropy max
+F010,M12_Q4_mean,12 NN: $Q_{4}$ mean
+F011,M12_Q4_std,12 NN: $Q_{4}$ SD
+F012,M12_Q4_min,12 NN: $Q_{4}$ min
+F013,M12_Q4_max,12 NN: $Q_{4}$ max
+F014,M12_Qbar4_mean,12 NN: $\overline{Q}_{4}$ mean
+F015,M12_Qbar4_std,12 NN: $\overline{Q}_{4}$ SD
+F016,M12_Qbar4_min,12 NN: $\overline{Q}_{4}$ min
+F017,M12_Qbar4_max,12 NN: $\overline{Q}_{4}$ max
+F018,M12_Q6_mean,12 NN: $Q_{6}$ mean
+F019,M12_Q6_std,12 NN: $Q_{6}$ SD
+F020,M12_Q6_min,12 NN: $Q_{6}$ min
+F021,M12_Q6_max,12 NN: $Q_{6}$ max
+F022,M12_Qbar6_mean,12 NN: $\overline{Q}_{6}$ mean
+F023,M12_Qbar6_std,12 NN: $\overline{Q}_{6}$ SD
+F024,M12_Qbar6_min,12 NN: $\overline{Q}_{6}$ min
+F025,M24_Q4_mean,24 NN: $Q_{4}$ mean
+F026,M24_Q4_std,24 NN: $Q_{4}$ SD
+F027,M24_Q4_min,24 NN: $Q_{4}$ min
+F028,M24_Q4_max,24 NN: $Q_{4}$ max
+F029,M24_Qbar4_mean,24 NN: $\overline{Q}_{4}$ mean
+F030,M24_Qbar4_std,24 NN: $\overline{Q}_{4}$ SD
+F031,M24_Qbar4_min,24 NN: $\overline{Q}_{4}$ min
+F032,M24_Qbar4_max,24 NN: $\overline{Q}_{4}$ max
+F033,M24_Q6_mean,24 NN: $Q_{6}$ mean
+F034,M24_Q6_std,24 NN: $Q_{6}$ SD
+F035,M24_Q6_min,24 NN: $Q_{6}$ min
+F036,M24_Q6_max,24 NN: $Q_{6}$ max
+F037,M24_Qbar6_mean,24 NN: $\overline{Q}_{6}$ mean
+F038,M24_Qbar6_std,24 NN: $\overline{Q}_{6}$ SD
+F039,M12_neighbor_distance_site_mean_mean,12 NN: mean(site distance mean)
+F040,M12_neighbor_distance_site_mean_std,12 NN: SD(site distance mean)
+F041,M12_neighbor_distance_site_mean_min,12 NN: min(site distance mean)
+F042,M12_neighbor_distance_site_mean_max,12 NN: max(site distance mean)
+F043,M12_neighbor_distance_site_std_mean,12 NN: mean(site distance SD)
+F044,M12_neighbor_distance_site_std_std,12 NN: SD(site distance SD)
+F045,M12_neighbor_distance_site_std_min,12 NN: min(site distance SD)
+F046,M12_neighbor_distance_site_std_max,12 NN: max(site distance SD)
+F047,M24_neighbor_distance_site_mean_mean,24 NN: mean(site distance mean)
+F048,M24_neighbor_distance_site_mean_std,24 NN: SD(site distance mean)
+F049,M24_neighbor_distance_site_mean_min,24 NN: min(site distance mean)
+F050,M24_neighbor_distance_site_mean_max,24 NN: max(site distance mean)
+F051,M24_neighbor_distance_site_std_mean,24 NN: mean(site distance SD)
+F052,M24_neighbor_distance_site_std_std,24 NN: SD(site distance SD)
+F053,M24_neighbor_distance_site_std_min,24 NN: min(site distance SD)
+F054,M24_neighbor_distance_site_std_max,24 NN: max(site distance SD)
+F055,Msite_RDF_first_peak_A,M--M pair-distance histogram peak position
+F056,M12_angle_mean_mean,12 NN: mean(site angle mean)
+F057,M12_angle_mean_std,12 NN: SD(site angle mean)
+F058,M12_angle_mean_min,12 NN: min(site angle mean)
+F059,M12_angle_mean_max,12 NN: max(site angle mean)
+F060,M12_angle_std_mean,12 NN: mean(site angle SD)
+F061,M12_angle_std_std,12 NN: SD(site angle SD)
+F062,M12_angle_std_min,12 NN: min(site angle SD)
+F063,M12_angle_std_max,12 NN: max(site angle SD)
+F064,M12_angle_entropy_mean,12 NN: mean(site angle entropy)
+F065,M12_angle_entropy_std,12 NN: SD(site angle entropy)
+F066,M12_angle_entropy_min,12 NN: min(site angle entropy)
+F067,M12_angle_entropy_max,12 NN: max(site angle entropy)
+F068,M24_angle_mean_mean,24 NN: mean(site angle mean)
+F069,M24_angle_mean_std,24 NN: SD(site angle mean)
+F070,M24_angle_mean_min,24 NN: min(site angle mean)
+F071,M24_angle_mean_max,24 NN: max(site angle mean)
+F072,M24_angle_std_mean,24 NN: mean(site angle SD)
+F073,M24_angle_std_std,24 NN: SD(site angle SD)
+F074,M24_angle_std_min,24 NN: min(site angle SD)
+F075,M24_angle_std_max,24 NN: max(site angle SD)
+F076,M24_angle_entropy_mean,24 NN: mean(site angle entropy)
+F077,M24_angle_entropy_std,24 NN: SD(site angle entropy)
+F078,M24_angle_entropy_min,24 NN: min(site angle entropy)
+F079,M24_angle_entropy_max,24 NN: max(site angle entropy)
+F080,M12_alpha_absmean,12 NN: mean $|\alpha|$
+F081,M12_alpha_offdiag_absmean,12 NN: mean $|\alpha|$ (unlike pairs)
+F082,M12_alpha_span,12 NN: $\alpha$ span
+F083,M24_alpha_absmean,24 NN: mean $|\alpha|$
+F084,M24_alpha_offdiag_absmean,24 NN: mean $|\alpha|$ (unlike pairs)
+F085,M24_alpha_span,24 NN: $\alpha$ span
+F086,M12_graph_degree_mean,12 NN: mean graph degree
+F087,M12_graph_degree_std,12 NN: SD(graph degree)
+F088,M12_graph_clustering_mean,12 NN: mean clustering coefficient
+F089,M12_graph_triangles,12 NN: triangle count
+F090,M24_graph_degree_mean,24 NN: mean graph degree
+F091,M24_graph_degree_std,24 NN: SD(graph degree)
+F092,voro_M_volume_mean,"mean(M-site Voronoi-cell volume, $\mathrm{\AA}^3$)"
+F093,voro_M_volume_std,"SD(M-site Voronoi-cell volume, $\mathrm{\AA}^3$)"
+F094,voro_M_volume_min,"min(M-site Voronoi-cell volume, $\mathrm{\AA}^3$)"
+F095,voro_M_volume_max,"max(M-site Voronoi-cell volume, $\mathrm{\AA}^3$)"
+F096,voro_M_nvertices_mean,mean(vertex count)
+F097,voro_M_nvertices_std,SD(vertex count)
+F098,voro_M_nvertices_min,min(vertex count)
+F099,voro_M_nvertices_max,max(vertex count)
+F100,voro_M_nfaces_mean,mean(face count)
+F101,voro_M_nfaces_std,SD(face count)
+F102,voro_M_nfaces_min,min(face count)
+F103,voro_M_nfaces_max,max(face count)
+F104,voro_M_n3_mean,mean($n_3$)
+F105,voro_M_n3_std,SD($n_3$)
+F106,voro_M_n3_max,max($n_3$)
+F107,voro_M_n4_mean,mean($n_4$)
+F108,voro_M_n4_std,SD($n_4$)
+F109,voro_M_n4_min,min($n_4$)
+F110,voro_M_n4_max,max($n_4$)
+F111,voro_M_n5_mean,mean($n_5$)
+F112,voro_M_n5_std,SD($n_5$)
+F113,voro_M_n5_min,min($n_5$)
+F114,voro_M_n5_max,max($n_5$)
+F115,voro_M_n6plus_mean,mean($n_{\geq6}$)
+F116,voro_M_n6plus_std,SD($n_{\geq6}$)
+F117,voro_M_n6plus_min,min($n_{\geq6}$)
+F118,voro_M_n6plus_max,max($n_{\geq6}$)
+F119,voro_M_motif_entropy,Motif entropy
+F120,voro_M_unique_motifs,Unique motif count
+F121,voro_M_dominant_motif_fraction,Dominant motif fraction
+F122,catalog_motif_pentagonal_rich_fraction,Five-edged-face-rich fraction
+F123,catalog_motif_fourfold_rich_fraction,Four-edged-face-rich fraction
+F124,catalog_motif_sixfold_rich_fraction,At-least-six-edged-face-rich fraction
+F125,catalog_motif_mixed_fraction,Mixed-motif fraction
+F126,catalog_motif_cn_le10_fraction,Fraction with CN $\leq10$
+F127,catalog_motif_cn_11_13_fraction,Fraction with CN $11$–$13$
+F128,catalog_motif_cn_ge14_fraction,Fraction with CN $\geq14$

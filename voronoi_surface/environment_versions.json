@@ -1,0 +1,12 @@
+{
+  "tested_runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "SciencePlots": "2.2.2",
+    "python": "3.12.14"
+  },
+  "geometry_method_unchanged": true,
+  "font_family": "Arial (regular), with STIX mathematical glyphs"
+}
